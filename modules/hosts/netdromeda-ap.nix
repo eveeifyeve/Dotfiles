@@ -3,7 +3,7 @@
 {
   #TODO: migrate to finix.
   nixos.configurations.netdromeda-ap.module = {
-    system.stateVersion = "26.11";
+    system.stateVersion = "27.05";
     nixpkgs.hostPlatform = "aarch64-linux";
 
     fileSystems."/" = {

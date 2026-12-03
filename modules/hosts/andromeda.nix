@@ -1,7 +1,7 @@
 { config, ... }:
 {
   nixos.configurations.andromeda.module = {
-    system.stateVersion = "26.05";
+    system.stateVersion = "27.05";
     nixpkgs.hostPlatform = "x86_64-linux";
 
     disko.devices.disk.main = {
